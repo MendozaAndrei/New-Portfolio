@@ -74,9 +74,9 @@ export default function Home() {
             ANDREI<br />MENDOZA
           </h1>
           <div className="flex justify-center items-center space-x-4">
-            <img src="/skills/icons8-github-96.png" className="w-16 h-16" />
-            <img src="/skills/icons8-linkedin-96.png" className="w-16 h-16" />
-            <img src="/skills/icons8-instagram-96.png" className="w-16 h-16" />
+            <a href='https://github.com/AndreiJan'><img src="/skills/icons8-github-96.png" className="w-16 h-16" /></a>
+            <a href='https://www.linkedin.com/in/andrei-mendoza-74b3872a1'><img src="/skills/icons8-linkedin-96.png" className="w-16 h-16" /></a>
+            <a href='https://www.instagram.com/andrei_jan_m'><img src="/skills/icons8-instagram-96.png" className="w-16 h-16" /></a>
           </div>
         </div>
       </div>
